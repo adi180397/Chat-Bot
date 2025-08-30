@@ -1,0 +1,11 @@
+langchain
+python-dotenv
+ipykernel
+langchain_community
+langchain-groq
+langchain-openai
+langchain_huggingface
+faiss-cpu
+sentence-transformers
+pandas
+numpy
